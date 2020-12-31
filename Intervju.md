@@ -24,3 +24,19 @@ BugTracker
 12. Da li aplikacija treba biti dostupna i na engleskom jeziku ?
 
 13. Ukoliko sam nešto zaboravio, molim Vas da navedete i dateljnije opišete kako bismo uspjeli sve napraviti. 
+
+Odgovori na pitanja:
+
+1. Aplikacija treba biti namijenjena firmi i to na način da grupa uposlenika koji se bave testiranjem mogu prijavljivati bugove, a developeri ih otklanjaju. Osim testerq, bugove mogu prijavljivati i klijenti ukoliko je proizvod već isporučen. 
+2. Vrste korisnika su developeri, testeri i klijenti, te administrator/ project manager koji upravlja projektima.
+3. Da. 
+4. Dovaoljan je naziv i kratak opis projekta, te dodati članove poput testera, klijenata i developeranu projekat. 
+5. Dovoljno je navesti neki naziv buga, kratak opis, a poželjno je i priložiti sliku. Osim toga, dobro bi bilo naznačiti i hitnost ili ozbiljnost buga.
+6. Kategorije bugova ostavljam Vama na izbor.
+7. Možete omogućiti neki vid komentara na bugove, gdje će se prikazati i ko je komentarisao bug, te koje je vrijeme komentarisanja.
+8. Nakon što tester ili klijent prijavi bug, bug ima status neriješenog. Nakon što developer ukloni problem, bug poprima status riješenog. To možete označiti običnin čekiranjem bugova.
+9. Bugove možete arhivirati.
+10. Možete kreirati statistiku u smislu da se prikazuje broj prijavljenih bugova po projektu ili eventualno neke korisnije informacije. To može biti vidljivo svima osim klijentima. Klijenti imaju pravo samo prijaviti bug, ali ne i vidjeti ostale bugove biti projekte koji nisu njihovi.
+11. Možete omogućiti pretragu po projektima.
+12. Aplikacija treba biti prilagođena i engleskom i b/h/s jeziku.
+
